@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>نور الدين ميتاني - تطبيق حسابات</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Login -->
+    <div id="login-screen" class="card center">
+      <h1>نور الدين ميتاني</h1>
+      <p class="sub">تصميم ( أبـــو ريـــــــان )</p>
+      <input id="username" placeholder="اسم المستخدم" />
+      <input id="password" type="password" placeholder="كلمة المرور" />
+      <button id="loginBtn"><i class="fa fa-right-to-bracket"></i> دخول</button>
+      <p class="hint">استخدم: admin / admin123</p>
+    </div>
+
+    <!-- Main app -->
+    <div id="main" class="hidden">
+      <header>
+        <div class="brand">نور الدين ميتاني</div>
+        <div class="user">المستخدم: <span id="currentUser">admin</span> <button id="logout"><i class="fa fa-right-from-bracket"></i> خروج</button></div>
+      </header>
+
+      <nav class="sidebar">
+        <button data-view="dashboard" class="active"><i class="fa fa-house"></i> الرئيسية</button>
+        <button data-view="inventory"><i class="fa fa-boxes-stacked"></i> المخازن</button>
+        <button data-view="purchases"><i class="fa fa-cart-arrow-down"></i> المشتريات</button>
+        <button data-view="sales"><i class="fa fa-cart-plus"></i> المبيعات</button>
+        <button data-view="suppliers"><i class="fa fa-truck"></i> الموردون</button>
+        <button data-view="customers"><i class="fa fa-user-group"></i> العملاء</button>
+        <button data-view="payments"><i class="fa fa-money-bill-wave"></i> الدفعات</button>
+        <button data-view="reports"><i class="fa fa-chart-line"></i> تقارير الأرباح</button>
+        <button data-view="statements"><i class="fa fa-file-invoice"></i> كشف حساب</button>
+        <button data-view="users"><i class="fa fa-users-cog"></i> إدارة المستخدمين</button>
+        <button data-view="settings"><i class="fa fa-gear"></i> الإعدادات</button>
+        <button data-view="backup"><i class="fa fa-database"></i> النسخة الاحتياطية</button>
+      </nav>
+
+      <main class="content">
+        <section id="dashboard" class="view"><h2>لوحة التحكم</h2><div id="dashboardCards"></div></section>
+        <section id="inventory" class="view hidden"><h2>إدارة المخازن</h2><div id="inventorySection"></div></section>
+        <section id="purchases" class="view hidden"><h2>فواتير المشتريات</h2><div id="purchasesSection"></div></section>
+        <section id="sales" class="view hidden"><h2>فواتير المبيعات</h2><div id="salesSection"></div></section>
+        <section id="suppliers" class="view hidden"><h2>الموردون</h2><div id="suppliersSection"></div></section>
+        <section id="customers" class="view hidden"><h2>العملاء</h2><div id="customersSection"></div></section>
+        <section id="payments" class="view hidden"><h2>الدفعات</h2><div id="paymentsSection"></div></section>
+        <section id="reports" class="view hidden"><h2>تقارير الأرباح</h2><div id="reportsSection"></div></section>
+        <section id="statements" class="view hidden"><h2>كشف حساب (عميل / مورد)</h2><div id="statementsSection"></div></section>
+        <section id="users" class="view hidden"><h2>إدارة المستخدمين</h2><div id="usersSection"></div></section>
+        <section id="settings" class="view hidden"><h2>الإعدادات</h2><button id="resetBtn"><i class="fa fa-trash"></i> تصفير الحساب</button></section>
+        <section id="backup" class="view hidden"><h2>النسخة الاحتياطية</h2><div id="backupSection"></div></section>
+      </main>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
